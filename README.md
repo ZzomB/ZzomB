@@ -1,16 +1,11 @@
-## Hi there 👋
+### 🛠️ Free Browser Tools ([WeDoDare](https://www.wedodare.com))
+Lightweight, no-login web utilities built for everyday workflows:
 
-<!--
-**ZzomB/ZzomB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Tool | Description |
+| :--- | :--- |
+| **[G2Thumbnail](https://www.wedodare.com/function/G2Thumbnail)** | Convert Google Drive share links into direct embed/thumbnail URLs for Markdown, blogs, and Notion |
+| **[PdfInkFill](https://www.wedodare.com/function/PdfInkFill)** | Fill, check, and sign PDF forms 100% locally in your browser (no server upload) |
+| **[SlowPin](https://www.wedodare.com/apps/SlowPin)** | A-B loop & pitch-preserving speed player for YouTube and local media with URL sharing |
+| **[ShhTimer](https://www.wedodare.com/apps/ShhTimer)** | Earphone-only nap alarm & timer that rings only in headphones |
+| **[PitchInk](https://www.wedodare.com/apps/PitchInk)** | Real-time vocal pitch monitor with piano-roll graph and 5-min synced playback |
+| **[Markdown + LaTeX Renderer](https://www.wedodare.com/function/MarkdownWithFormulaRenderer)** | Render Markdown & LaTeX formulas cleanly and share via URL |
